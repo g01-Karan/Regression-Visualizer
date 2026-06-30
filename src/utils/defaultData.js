@@ -1,0 +1,22 @@
+export const DEFAULT_DATASET = [
+  { age: 25, experience: 1, income: 30450 },
+  { age: 30, experience: 3, income: 35670 },
+  { age: 47, experience: 2, income: 31580 },
+  { age: 32, experience: 5, income: 40130 },
+  { age: 43, experience: 10, income: 47830 },
+  { age: 51, experience: 7, income: 41630 },
+  { age: 28, experience: 5, income: 41340 },
+  { age: 33, experience: 4, income: 37650 },
+  { age: 37, experience: 5, income: 40250 },
+  { age: 39, experience: 8, income: 45150 },
+  { age: 29, experience: 1, income: 27840 },
+  { age: 47, experience: 9, income: 46110 },
+  { age: 54, experience: 5, income: 36720 },
+  { age: 51, experience: 4, income: 34800 },
+  { age: 44, experience: 12, income: 51300 },
+  { age: 41, experience: 6, income: 38900 },
+  { age: 58, experience: 17, income: 63600 },
+  { age: 23, experience: 1, income: 30870 },
+  { age: 44, experience: 9, income: 48700 },
+  { age: 37, experience: 10, income: 49300 }
+];
